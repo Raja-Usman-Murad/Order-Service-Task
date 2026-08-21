@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS orders_test;
+GRANT ALL PRIVILEGES ON orders_test.* TO 'orders'@'%';
+FLUSH PRIVILEGES;
